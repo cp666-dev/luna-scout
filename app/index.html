@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Scout</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/luna.global.js"></script>
+  <script defer src="catalogue.js"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="suggest.js"></script>
+  <script defer src="logic.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img width="38" height="38" src="icon.png" alt="">
+      <h1>Scout</h1>
+    </header>
+    <section>
+      <label>Suggest Add Ons
+        <input type="checkbox" role="switch" disabled>
+      </label>
+      <p id="status" role="status">Connecting to LUNA…</p>
+    </section>
+    <p>After a minute on one task, Scout can suggest a tool in LUNA. You choose whether to open or install it.</p>
+    <details>
+      <summary>Timing and privacy</summary>
+      <p>Scout waits for playback and recording to stop. You’ll see at most one suggestion every 10 minutes, or every 30 minutes for the same task.</p>
+      <p>Scout reads recent edits, selections, playback, bounces and open plug-in windows in memory. Only your setting, suggestion times and choices are saved in LUNA.</p>
+    </details>
+  </main>
+</body>
+</html>

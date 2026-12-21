@@ -1,0 +1,27 @@
+{
+  "package_name": "Scout",
+  "id": "com.cp.scout",
+  "title": "Scout",
+  "version": "1.0.0",
+  "manufacturer": "CP",
+  "description": [
+    "Scout suggests Add Ons as you work in LUNA. Close the window and keep working. Suggestions appear in LUNA when playback stops. All activity stays on this computer."
+  ],
+  "categories": [
+    "Workflow"
+  ],
+  "sdk_version": "3.1.3.101",
+  "min_luna_version": "3.1.3",
+  "html": "index.html",
+  "target": "window",
+  "targets": [
+    "window"
+  ],
+  "width": 354,
+  "height": 322,
+  "run_hidden": true,
+  "unload_on_close": false,
+  "icon": "icon.png",
+  "screenshot": "screenshot.png",
+  "floating": false
+}
