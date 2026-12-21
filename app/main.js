@@ -15,6 +15,11 @@
   Luna.bindShortcuts(luna);
   const storage = luna.storage.context('com.cp.scout.suggest');
   const suggestions = new ScoutLogic.Suggester(luna, { table: ScoutCatalogue, emit() {} });
+  function updateCatalogue() {
+    const host = luna.gui?.addOns?.byId("com.cp.scout");
+    const allowed = host?.networkAllowed?.value?.includes("raw.githubusercontent.com");
+    if (recorder) void ScoutCatalogue.update(allowed);
+  }
   let recorder;
   let events = [];
   let changed = false;
@@ -57,6 +62,7 @@
     if (enabled) {
       recorder = new ScoutLogic.Recorder(luna, { emit: receive });
       await recorder.start();
+      updateCatalogue();
     } else {
       recorder?.stop();
       recorder = null;
@@ -101,5 +107,6 @@
       });
     }
     poll();
+    globalThis.setInterval?.(updateCatalogue, 3600000);
   });
 })();

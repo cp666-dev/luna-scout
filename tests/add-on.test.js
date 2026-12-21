@@ -414,6 +414,7 @@ it('requires continuous observations and restores cooldowns on restart', () => {
 });
 
 it('has local picks for every task and only offers LUNA actions', async () => {
+  globalThis.ScoutSnapshot = (await import('../catalogue.json')).default;
   await import('../app/catalogue.js');
   for (const label of Rules.LABELS) {
     const picks = ScoutCatalogue.tasks[label];

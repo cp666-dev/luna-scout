@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Scout</title>
+  <title>Scout - Add On Recommender</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="vendor/luna.global.js"></script>
+  <script defer src="snapshot.js"></script>
   <script defer src="catalogue.js"></script>
   <script defer src="rules.js"></script>
   <script defer src="suggest.js"></script>
@@ -16,7 +17,7 @@
   <main>
     <header>
       <img width="38" height="38" src="icon.png" alt="">
-      <h1>Scout</h1>
+      <h1>Scout - Add On Recommender</h1>
     </header>
     <section>
       <label>Suggest Add Ons
@@ -28,7 +29,8 @@
     <details>
       <summary>Timing and privacy</summary>
       <p>Scout waits for playback and recording to stop. You’ll see at most one suggestion every 10 minutes, or every 30 minutes for the same task.</p>
-      <p>Scout reads recent edits, selections, playback, bounces and open plug-in windows in memory. Only your setting, suggestion times and choices are saved in LUNA.</p>
+      <p>Scout reads recent edits, selections, playback, bounces and open plug-in windows in memory. Your setting, suggestion times and choices stay in LUNA.</p>
+      <p id="updates">Scout includes an offline catalogue. Allow raw.githubusercontent.com in LUNA for daily updates. No session data is sent.</p>
     </details>
   </main>
 </body>

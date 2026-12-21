@@ -1,4 +1,4 @@
-globalThis.ScoutCatalogue = {
+const editorial = {
   "tasks": {
     "recording": [
       {
@@ -113,3 +113,68 @@ globalThis.ScoutCatalogue = {
     ]
   }
 };
+
+// Names and IDs come from the marketplace. Keep short, hand-written copy
+// where available, but never retain an unlisted tool.
+(function (root) {
+  const url = 'https://raw.githubusercontent.com/cp666-dev/luna-scout/main/catalogue.json';
+  const day = 86400000;
+  const cacheKey = 'scout.catalogue.v1';
+  const table = root.ScoutCatalogue = {};
+
+  const contexts = {
+    recording: 'recording', comping: 'comping takes', editing: 'editing audio',
+    midi: 'working with MIDI', mixing: 'mixing', setup: 'setting up a session',
+    sound: 'shaping sounds', export: 'exporting audio'
+  };
+  function rank(rows) {
+    if (!Array.isArray(rows) || !rows.length || rows.length > 10000) throw Error('Invalid catalogue');
+    const tasks = {};
+    for (const [task, picks] of Object.entries(editorial.tasks)) {
+      const list = [];
+      for (const {id, name, scores} of rows) {
+        if (id === 'com.cp.scout' || typeof id !== 'string' || !/^[a-z0-9_.-]{1,150}$/.test(id)) continue;
+        if (typeof name !== 'string' || !name.trim() || name.length > 100 || /[<>@\p{C}]/u.test(name)) continue;
+        const index = picks.findIndex(p => p.id === id);
+        const score = scores?.[task];
+        if (score !== undefined && (!Number.isInteger(score) || score > 12 || score < 0)) continue;
+        if (index < 0 && !(score >= 4)) continue;
+        const weight = index < 0 ? score : Math.max(score || 0, 11 - index);
+        list.push({ id, name, weight, blurb: picks[index]?.blurb || `A tool for ${contexts[task]}.` });
+      }
+      tasks[task] = list.sort((a,b) => b.weight - a.weight || a.name.localeCompare(b.name));
+    }
+    return tasks;
+  }
+
+  table.rank = rank;
+  table.tasks = rank(root.ScoutSnapshot);
+  let checked = 0;
+  function use(rows) {
+    const tasks = rank(rows);
+    if (Object.values(tasks).some(list => !list.length)) throw Error('Incomplete catalogue');
+    table.tasks = tasks;
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem(cacheKey));
+    if (saved && saved.time <= Date.now()) {
+      use(saved.rows);
+      checked = saved.time;
+    }
+  } catch { /* Storage can be disabled in a host web view. */ }
+
+  table.update = async function (allowed) {
+    if (!allowed || Date.now() - checked < day) return;
+    checked = Date.now();
+    try {
+      const response = await fetch(url, {
+        credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error',
+        signal: AbortSignal.timeout(12000)
+      });
+      if (!response.ok) return;
+      const rows = await response.json();
+      use(rows);
+      localStorage.setItem(cacheKey, JSON.stringify({time:checked, rows}));
+    } catch { /* Keep the last usable ranking when offline. */ }
+  };
+})(globalThis);

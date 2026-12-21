@@ -6,7 +6,8 @@ import { sdk } from '../sdk.js';
 import '../app/logic.js';
 import '../app/suggest.js';
 import '../app/rules.js';
-import '../app/catalogue.js';
+globalThis.ScoutSnapshot = JSON.parse(readFileSync('catalogue.json'));
+await import('../app/catalogue.js');
 
 const { Luna } = createRequire(import.meta.url)(sdk + '/dist/index.cjs');
 

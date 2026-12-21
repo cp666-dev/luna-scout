@@ -1,0 +1,883 @@
+[
+  {
+    "id": "com.abu.a_better_solo",
+    "name": "A Better Solo",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.abu.floating_markers",
+    "name": "Floating Markers",
+    "scores": {}
+  },
+  {
+    "id": "com.ahlstromaudio.auto_sort",
+    "name": "Session Prep",
+    "scores": {
+      "mixing": 4,
+      "setup": 12,
+      "export": 5
+    }
+  },
+  {
+    "id": "com.ahlstromaudio.group_manager",
+    "name": "Group Manager",
+    "scores": {
+      "mixing": 5,
+      "setup": 5
+    }
+  },
+  {
+    "id": "com.audioplanet.default_inserts",
+    "name": "Default Inserts",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.audioplanet.song_bounce",
+    "name": "Song Bounce",
+    "scores": {
+      "export": 7
+    }
+  },
+  {
+    "id": "com.audioplanet.version_export",
+    "name": "Import/Export",
+    "scores": {
+      "export": 7
+    }
+  },
+  {
+    "id": "com.auricleaudio.audio-aligner",
+    "name": "Audio Aligner",
+    "scores": {
+      "editing": 7
+    }
+  },
+  {
+    "id": "com.auricleaudio.outputanalyser",
+    "name": "Output Analyser",
+    "scores": {
+      "mixing": 6
+    }
+  },
+  {
+    "id": "com.connor.lyric-stutter",
+    "name": "Lyric Stutter",
+    "scores": {}
+  },
+  {
+    "id": "com.connor.reverse-swell",
+    "name": "Reverse Swell",
+    "scores": {}
+  },
+  {
+    "id": "com.cp.assistant",
+    "name": "UA Assistive Intelligence",
+    "scores": {
+      "setup": 6
+    }
+  },
+  {
+    "id": "com.cp.golden_ears",
+    "name": "Golden Ears",
+    "scores": {
+      "mixing": 7
+    }
+  },
+  {
+    "id": "com.cp.interdaw",
+    "name": "InterDAW",
+    "scores": {
+      "export": 5
+    }
+  },
+  {
+    "id": "com.cp.sdkcontroller",
+    "name": "SDK Controller",
+    "scores": {}
+  },
+  {
+    "id": "com.cp.spark",
+    "name": "Spark MCP",
+    "scores": {
+      "mixing": 6
+    }
+  },
+  {
+    "id": "com.cp.universe.pulseaa5e",
+    "name": "Pulse",
+    "scores": {}
+  },
+  {
+    "id": "com.cp.universe.trackglow4ba7",
+    "name": "Track Glow",
+    "scores": {
+      "mixing": 5,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.cp.universewrapped",
+    "name": "Universe Wrapped",
+    "scores": {
+      "setup": 5
+    }
+  },
+  {
+    "id": "com.dawnchorus.voiceunit",
+    "name": "AI Voice & Sound Unit",
+    "scores": {
+      "sound": 7
+    }
+  },
+  {
+    "id": "com.denisb3142.dual-window-sync",
+    "name": "Dual Window Sync",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.denisb3142.midi-list-editor",
+    "name": "MIDI List Editor",
+    "scores": {
+      "midi": 9
+    }
+  },
+  {
+    "id": "com.denisb3142.undo-history-browser",
+    "name": "Undo History Browser",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.dynamicsoundworks.colorplus",
+    "name": "COLOR+",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.eventfieldaudio.automatey.luna",
+    "name": "Automatey",
+    "scores": {}
+  },
+  {
+    "id": "com.eventfieldaudio.breakchopper.luna",
+    "name": "BreakChopper",
+    "scores": {
+      "comping": 4,
+      "editing": 5
+    }
+  },
+  {
+    "id": "com.eventfieldaudio.clickyclippy.luna",
+    "name": "Clicky Clippy",
+    "scores": {}
+  },
+  {
+    "id": "com.eventfieldaudio.codependent.luna",
+    "name": "Codependent",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.eventfieldaudio.glowjob.luna",
+    "name": "Glow Job",
+    "scores": {
+      "recording": 5
+    }
+  },
+  {
+    "id": "com.eventfieldaudio.notespad.luna",
+    "name": "Notes Pad",
+    "scores": {
+      "setup": 6
+    }
+  },
+  {
+    "id": "com.eventfieldaudio.percussivemaintenance.luna",
+    "name": "Percussive Maintenance",
+    "scores": {}
+  },
+  {
+    "id": "com.eventfieldaudio.twotimer.luna",
+    "name": "Two Timer",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.eventfieldaudio.usefulimplements.luna",
+    "name": "A Box of Useful Implements",
+    "scores": {
+      "midi": 7
+    }
+  },
+  {
+    "id": "com.example.mute_button",
+    "name": "Mute Button",
+    "scores": {}
+  },
+  {
+    "id": "com.example.return_audition",
+    "name": "Advanced Solo",
+    "scores": {}
+  },
+  {
+    "id": "com.example.transport_remote",
+    "name": "Transport Remote",
+    "scores": {
+      "recording": 5
+    }
+  },
+  {
+    "id": "com.faderplus.luna",
+    "name": "FADER+",
+    "scores": {
+      "mixing": 7
+    }
+  },
+  {
+    "id": "com.fedetrillo.ab_monitor",
+    "name": "AB Monitor",
+    "scores": {
+      "recording": 4,
+      "mixing": 6
+    }
+  },
+  {
+    "id": "com.fedetrillo.align",
+    "name": "V-Align",
+    "scores": {
+      "editing": 8
+    }
+  },
+  {
+    "id": "com.fedetrillo.arranger",
+    "name": "Arranger",
+    "scores": {
+      "editing": 5,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.fedetrillo.breakshuffle",
+    "name": "Break Shuffle",
+    "scores": {
+      "editing": 6,
+      "midi": 4,
+      "sound": 6
+    }
+  },
+  {
+    "id": "com.fedetrillo.compact_mixer",
+    "name": "Compact Mixer",
+    "scores": {
+      "mixing": 8,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.fedetrillo.cuemixes",
+    "name": "Cue Mixes",
+    "scores": {
+      "recording": 8,
+      "mixing": 6
+    }
+  },
+  {
+    "id": "com.fedetrillo.doubletake",
+    "name": "Double Take",
+    "scores": {
+      "recording": 4,
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.fedetrillo.fades",
+    "name": "Fades",
+    "scores": {
+      "editing": 4,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.fedetrillo.lunasuite",
+    "name": "LunaSuite",
+    "scores": {
+      "setup": 5
+    }
+  },
+  {
+    "id": "com.fedetrillo.midicapture",
+    "name": "MIDI Capture",
+    "scores": {
+      "midi": 7
+    }
+  },
+  {
+    "id": "com.fedetrillo.midicreator",
+    "name": "MIDI Creator",
+    "scores": {
+      "midi": 9
+    }
+  },
+  {
+    "id": "com.fedetrillo.midigear",
+    "name": "MIDI Gear",
+    "scores": {
+      "midi": 7
+    }
+  },
+  {
+    "id": "com.fedetrillo.modulators",
+    "name": "Modulators",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.fedetrillo.stemsversions",
+    "name": "Stems & Versions",
+    "scores": {
+      "mixing": 5,
+      "export": 4
+    }
+  },
+  {
+    "id": "com.fedetrillo.stepdice",
+    "name": "Step Dice",
+    "scores": {
+      "midi": 8
+    }
+  },
+  {
+    "id": "com.fedetrillo.strummer",
+    "name": "Strummer",
+    "scores": {
+      "midi": 5,
+      "sound": 5
+    }
+  },
+  {
+    "id": "com.fedetrillo.toolbox",
+    "name": "Toolbox",
+    "scores": {
+      "setup": 5
+    }
+  },
+  {
+    "id": "com.fedetrillo.varispeed",
+    "name": "Varispeed",
+    "scores": {
+      "recording": 6
+    }
+  },
+  {
+    "id": "com.fedetrillo.vocaltrim",
+    "name": "Vocal Trim",
+    "scores": {
+      "editing": 4,
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.fourdogslong.advanced_automation",
+    "name": "Advanced Automation",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.fourdogslong.batch_track_rename",
+    "name": "Batch Track Rename",
+    "scores": {
+      "setup": 9
+    }
+  },
+  {
+    "id": "com.fourdogslong.file_browser",
+    "name": "File Browser",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.fourdogslong.loop_lock",
+    "name": "Loop Lock",
+    "scores": {}
+  },
+  {
+    "id": "com.fractalrecall.fm3fm9",
+    "name": "Preset Recall for Fractal FM3/FM9",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.frankiepc.mvm_motion_match_025",
+    "name": "Music Video Maker by FrankiePCastle",
+    "scores": {}
+  },
+  {
+    "id": "com.hopefulmelody.mixer-remote",
+    "name": "Mixer Remote",
+    "scores": {
+      "mixing": 7
+    }
+  },
+  {
+    "id": "com.jacobbrakow.econsole",
+    "name": "Console Mixer",
+    "scores": {
+      "mixing": 8
+    }
+  },
+  {
+    "id": "com.jacobsilver.track_view",
+    "name": "Track View",
+    "scores": {
+      "mixing": 7,
+      "setup": 6
+    }
+  },
+  {
+    "id": "com.jhaydon.console_610",
+    "name": "610 Console",
+    "scores": {
+      "recording": 8,
+      "comping": 6,
+      "mixing": 10,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.johnm.preset_finder",
+    "name": "Preset Finder",
+    "scores": {}
+  },
+  {
+    "id": "com.johnmulholland.strip-favorites",
+    "name": "Phases",
+    "scores": {
+      "mixing": 6,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.jonathan.session_cleaner_pro",
+    "name": "Session Cleaner Pro",
+    "scores": {
+      "editing": 6,
+      "setup": 6
+    }
+  },
+  {
+    "id": "com.juanbru.gainstaging",
+    "name": "Gain Staging",
+    "scores": {
+      "mixing": 7
+    }
+  },
+  {
+    "id": "com.juanbru.phasealign",
+    "name": "Phase Align",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.juanbru.recordinglevel",
+    "name": "Recording Level",
+    "scores": {
+      "recording": 7,
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.julianprindle.vinyl_stop",
+    "name": "Vinyl Stop",
+    "scores": {}
+  },
+  {
+    "id": "com.kemperrecall.performance",
+    "name": "Preset Changer for KEMPER",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.logicimporter.addon",
+    "name": "Logic Importer",
+    "scores": {}
+  },
+  {
+    "id": "com.lunatools.trackforge",
+    "name": "Multitrack Creator",
+    "scores": {}
+  },
+  {
+    "id": "com.maxhulker.stable_audio_generator",
+    "name": "Stable Audio Generator",
+    "scores": {}
+  },
+  {
+    "id": "com.momakkimusic.uf8_trim_phase",
+    "name": "UF8 Trim and Phase",
+    "scores": {
+      "editing": 4,
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.neilsattin.pedal_presets",
+    "name": "Pedal Presets",
+    "scores": {}
+  },
+  {
+    "id": "com.neilsattin.swipe_comp",
+    "name": "Swipe Comping",
+    "scores": {
+      "comping": 10
+    }
+  },
+  {
+    "id": "com.noirlab.noir_synth_studio",
+    "name": "Noir Synth Studio",
+    "scores": {
+      "midi": 6,
+      "sound": 9
+    }
+  },
+  {
+    "id": "com.oceanbayplugins.gainkiller",
+    "name": "Gainkiller",
+    "scores": {
+      "mixing": 7
+    }
+  },
+  {
+    "id": "com.r-mcg.luna-profiles",
+    "name": "User Prefs",
+    "scores": {
+      "setup": 5
+    }
+  },
+  {
+    "id": "com.ramironieto.color-vca",
+    "name": "Color VCA",
+    "scores": {
+      "mixing": 6,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.ranrun.mix_snapshots",
+    "name": "Mix Snapshots",
+    "scores": {
+      "mixing": 8
+    }
+  },
+  {
+    "id": "com.ranrun.pushdesk_luna",
+    "name": "PushDesk for LUNA",
+    "scores": {
+      "mixing": 4
+    }
+  },
+  {
+    "id": "com.ranrun.sample_browser",
+    "name": "Sample Browser",
+    "scores": {}
+  },
+  {
+    "id": "com.ranrun.session_transpose",
+    "name": "Session Transpose",
+    "scores": {
+      "editing": 5,
+      "setup": 5
+    }
+  },
+  {
+    "id": "com.ranrun.session_versions",
+    "name": "Session Versions",
+    "scores": {
+      "setup": 8
+    }
+  },
+  {
+    "id": "com.renzui.rhythm-lab-analysis",
+    "name": "Rhythm Lab",
+    "scores": {}
+  },
+  {
+    "id": "com.rmcg.bar_beat",
+    "name": "Bar & Beat",
+    "scores": {
+      "recording": 5,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.rmcg.cliptrace",
+    "name": "ClipTrace",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.rmcg.drumconform",
+    "name": "DrumConform",
+    "scores": {
+      "editing": 5,
+      "midi": 9
+    }
+  },
+  {
+    "id": "com.rmcg.quantize",
+    "name": "Quantize",
+    "scores": {
+      "editing": 6,
+      "midi": 9,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.rmcg.subdivision-click",
+    "name": "Subdivision Click",
+    "scores": {}
+  },
+  {
+    "id": "com.ryasixx.luna_ai_bridge",
+    "name": "LUNA AI Bridge",
+    "scores": {
+      "mixing": 6
+    }
+  },
+  {
+    "id": "com.shawnist.groove-deck",
+    "name": "Listening Booth",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.shawnist.luna-mcp",
+    "name": "Session Control: A LUNA MCP",
+    "scores": {}
+  },
+  {
+    "id": "com.shawnrasson.ox-tone-recall",
+    "name": "OX Tone Recall",
+    "scores": {
+      "recording": 5
+    }
+  },
+  {
+    "id": "com.studiomind.luna.drumgrid",
+    "name": "StudioMind MIDI Drum Editor",
+    "scores": {
+      "midi": 11
+    }
+  },
+  {
+    "id": "com.tobaccoroadstudios.feeds",
+    "name": "Feeds",
+    "scores": {
+      "mixing": 5,
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.tobaccoroadstudios.margin",
+    "name": "Margin",
+    "scores": {
+      "setup": 6
+    }
+  },
+  {
+    "id": "com.tobaccoroadstudios.underline",
+    "name": "Underline",
+    "scores": {}
+  },
+  {
+    "id": "com.track_show_hide",
+    "name": "Track Show/Hide",
+    "scores": {
+      "setup": 8
+    }
+  },
+  {
+    "id": "com.tyerex.frosty-faders",
+    "name": "Frosty Faders",
+    "scores": {
+      "mixing": 9
+    }
+  },
+  {
+    "id": "com.uaudio.falling_notes",
+    "name": "Falling Notes",
+    "scores": {
+      "midi": 9
+    }
+  },
+  {
+    "id": "com.uaudio.markers",
+    "name": "Markers",
+    "scores": {
+      "editing": 7,
+      "setup": 6
+    }
+  },
+  {
+    "id": "com.uaudio.midi_notation",
+    "name": "MIDI Notation",
+    "scores": {
+      "midi": 7
+    }
+  },
+  {
+    "id": "com.uaudio.midi-learn",
+    "name": "MIDI Learn",
+    "scores": {
+      "midi": 7
+    }
+  },
+  {
+    "id": "com.uaudio.moon_walker",
+    "name": "Moon Walker",
+    "scores": {
+      "midi": 8,
+      "sound": 6
+    }
+  },
+  {
+    "id": "com.uaudio.piano_lessons",
+    "name": "Piano Lessons",
+    "scores": {
+      "midi": 8
+    }
+  },
+  {
+    "id": "com.uaudio.score_view",
+    "name": "Score View",
+    "scores": {
+      "midi": 5
+    }
+  },
+  {
+    "id": "com.uaudio.studiolo",
+    "name": "StudioLo",
+    "scores": {
+      "mixing": 5
+    }
+  },
+  {
+    "id": "com.uaudio.video_window",
+    "name": "Video Window",
+    "scores": {}
+  },
+  {
+    "id": "com.vvozmitsel.sound_browser",
+    "name": "Sound Browser",
+    "scores": {}
+  },
+  {
+    "id": "com.worm.phaseslip",
+    "name": "PhaseSlip",
+    "scores": {
+      "editing": 5
+    }
+  },
+  {
+    "id": "de.alex.luna_settings_reset",
+    "name": "LUNA Settings Reset Beta",
+    "scores": {}
+  },
+  {
+    "id": "de.alex.song_batch_export",
+    "name": "Song Batch",
+    "scores": {
+      "export": 6
+    }
+  },
+  {
+    "id": "es.elper.mididigger",
+    "name": "MIDI Digger",
+    "scores": {
+      "midi": 7
+    }
+  },
+  {
+    "id": "fr.mitch.global_stereo_to_mono",
+    "name": "Global Stereo to Mono",
+    "scores": {
+      "mixing": 8,
+      "setup": 5
+    }
+  },
+  {
+    "id": "io.github.iamadan.luna_ni_kontrol_mk3",
+    "name": "LUNA → NI Kontrol Mk3",
+    "scores": {}
+  },
+  {
+    "id": "io.github.jschwartz-ua.bar_beat_counter",
+    "name": "Bar Beat Counter",
+    "scores": {}
+  },
+  {
+    "id": "io.github.shawngrona.comp_machine",
+    "name": "Comp Machine",
+    "scores": {}
+  },
+  {
+    "id": "io.github.shawngrona.newb",
+    "name": "Newb",
+    "scores": {}
+  },
+  {
+    "id": "local.workflow.sample-browser",
+    "name": "MEDIA BROWSER",
+    "scores": {}
+  },
+  {
+    "id": "local.workflow.selection-inspector",
+    "name": "SELECTION INSPECTOR",
+    "scores": {
+      "setup": 5
+    }
+  },
+  {
+    "id": "net.formsonics.signal-map",
+    "name": "Signal Map",
+    "scores": {}
+  },
+  {
+    "id": "org.ghostmidieditor.luna",
+    "name": "Ghost MIDI Editor",
+    "scores": {
+      "midi": 9
+    }
+  },
+  {
+    "id": "se.strawberryhill.track-notes",
+    "name": "Track Notes",
+    "scores": {
+      "setup": 8
+    }
+  },
+  {
+    "id": "studio.paroles",
+    "name": "Lyrics",
+    "scores": {
+      "recording": 6
+    }
+  }
+]

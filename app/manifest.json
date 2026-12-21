@@ -1,8 +1,8 @@
 {
-  "package_name": "Scout",
+  "package_name": "Scout - Add On Recommender",
   "id": "com.cp.scout",
-  "title": "Scout",
-  "version": "1.0.0",
+  "title": "Scout - Add On Recommender",
+  "version": "1.1.0",
   "manufacturer": "CP",
   "description": [
     "Scout suggests Add Ons as you work in LUNA. Close the window and keep working. Suggestions appear in LUNA when playback stops. All activity stays on this computer."
@@ -23,5 +23,8 @@
   "unload_on_close": false,
   "icon": "icon.png",
   "screenshot": "screenshot.png",
-  "floating": false
+  "floating": false,
+  "network": [
+    "raw.githubusercontent.com"
+  ]
 }
