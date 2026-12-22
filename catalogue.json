@@ -237,6 +237,13 @@
     }
   },
   {
+    "id": "com.fabrizio.text_to_midi",
+    "name": "text to midi",
+    "scores": {
+      "midi": 6
+    }
+  },
+  {
     "id": "com.faderplus.luna",
     "name": "FADER+",
     "scores": {
