@@ -433,6 +433,13 @@
     "scores": {}
   },
   {
+    "id": "com.grobbie.yazatameter",
+    "name": "Yazata's Meter",
+    "scores": {
+      "mixing": 10
+    }
+  },
+  {
     "id": "com.hopefulmelody.mixer-remote",
     "name": "Mixer Remote",
     "scores": {
