@@ -64,6 +64,13 @@
     }
   },
   {
+    "id": "com.auricleaudio.sessiontimer",
+    "name": "Session Manager",
+    "scores": {
+      "setup": 8
+    }
+  },
+  {
     "id": "com.connor.lyric-stutter",
     "name": "Lyric Stutter",
     "scores": {}
@@ -515,6 +522,11 @@
     }
   },
   {
+    "id": "com.juantunix.pro-tools-importer",
+    "name": "Pro Tools Importer",
+    "scores": {}
+  },
+  {
     "id": "com.julianprindle.vinyl_stop",
     "name": "Vinyl Stop",
     "scores": {}
@@ -654,6 +666,14 @@
     }
   },
   {
+    "id": "com.rmcg.luna_remote",
+    "name": "LUNA Remote Control",
+    "scores": {
+      "recording": 7,
+      "setup": 4
+    }
+  },
+  {
     "id": "com.rmcg.quantize",
     "name": "Quantize",
     "scores": {
@@ -666,6 +686,13 @@
     "id": "com.rmcg.subdivision-click",
     "name": "Subdivision Click",
     "scores": {}
+  },
+  {
+    "id": "com.robbjolley.british_console_mixer",
+    "name": "British Console Mixer",
+    "scores": {
+      "mixing": 10
+    }
   },
   {
     "id": "com.ryasixx.luna_ai_bridge",
@@ -776,6 +803,14 @@
     "name": "Piano Lessons",
     "scores": {
       "midi": 8
+    }
+  },
+  {
+    "id": "com.uaudio.saturation-grieves",
+    "name": "Saturation by Grieves",
+    "scores": {
+      "editing": 4,
+      "setup": 6
     }
   },
   {
