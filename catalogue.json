@@ -539,9 +539,26 @@
     }
   },
   {
+    "id": "com.local.luna-midi-filter",
+    "name": "LUNA MIDI Filter",
+    "scores": {
+      "midi": 7,
+      "setup": 4
+    }
+  },
+  {
     "id": "com.logicimporter.addon",
     "name": "Logic Importer",
     "scores": {}
+  },
+  {
+    "id": "com.lunastudio.step-sequencer",
+    "name": "Step Sequencer",
+    "scores": {
+      "midi": 9,
+      "mixing": 4,
+      "sound": 5
+    }
   },
   {
     "id": "com.lunatools.trackforge",
@@ -843,6 +860,11 @@
     "scores": {
       "editing": 5
     }
+  },
+  {
+    "id": "com.worm.rcsurface",
+    "name": "RC Surface",
+    "scores": {}
   },
   {
     "id": "de.alex.luna_settings_reset",
