@@ -71,6 +71,11 @@
     }
   },
   {
+    "id": "com.cenrecprod.retrigger-lite",
+    "name": "RE TRIGGER Lite",
+    "scores": {}
+  },
+  {
     "id": "com.connor.lyric-stutter",
     "name": "Lyric Stutter",
     "scores": {}
@@ -591,6 +596,13 @@
     }
   },
   {
+    "id": "com.nestormusic.plugin_browser",
+    "name": "Plugin Browser",
+    "scores": {
+      "setup": 6
+    }
+  },
+  {
     "id": "com.noirlab.noir_synth_studio",
     "name": "Noir Synth Studio",
     "scores": {
@@ -864,6 +876,11 @@
   {
     "id": "com.worm.rcsurface",
     "name": "RC Surface",
+    "scores": {}
+  },
+  {
+    "id": "com.worm.rcsurfacefree",
+    "name": "RC Surface Free",
     "scores": {}
   },
   {
