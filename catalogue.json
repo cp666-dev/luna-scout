@@ -218,6 +218,13 @@
     "scores": {}
   },
   {
+    "id": "com.eventfieldaudio.rhythmatlas.luna",
+    "name": "Rhythm Atlas",
+    "scores": {
+      "midi": 6
+    }
+  },
+  {
     "id": "com.eventfieldaudio.twotimer.luna",
     "name": "Two Timer",
     "scores": {
@@ -442,6 +449,11 @@
   {
     "id": "com.frankiepc.mvm_motion_match_025",
     "name": "Music Video Maker by FrankiePCastle",
+    "scores": {}
+  },
+  {
+    "id": "com.gabrielacevedo.pluginfinder.luna",
+    "name": "PluginFinder",
     "scores": {}
   },
   {
@@ -946,6 +958,25 @@
     "id": "net.formsonics.signal-map",
     "name": "Signal Map",
     "scores": {}
+  },
+  {
+    "id": "nl.bijlsma.mix_project_organizer",
+    "name": "Mix Project Organizer",
+    "scores": {
+      "setup": 8
+    }
+  },
+  {
+    "id": "nl.bijlsma.send_mixer",
+    "name": "Send Mixer",
+    "scores": {}
+  },
+  {
+    "id": "nl.bijlsma.true_peak_normalizer",
+    "name": "Mix Gain Assistant",
+    "scores": {
+      "mixing": 7
+    }
   },
   {
     "id": "org.ghostmidieditor.luna",
