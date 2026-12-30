@@ -239,6 +239,16 @@
     }
   },
   {
+    "id": "com.example.analog_remote",
+    "name": "Analog Remote",
+    "scores": {}
+  },
+  {
+    "id": "com.example.mcu_control",
+    "name": "MCU Control",
+    "scores": {}
+  },
+  {
     "id": "com.example.mute_button",
     "name": "Mute Button",
     "scores": {}
@@ -452,6 +462,21 @@
     "scores": {}
   },
   {
+    "id": "com.gabrielacevedo.actionpalette.luna",
+    "name": "ActionPalette",
+    "scores": {
+      "setup": 4
+    }
+  },
+  {
+    "id": "com.gabrielacevedo.drumreplacer.luna",
+    "name": "DrumReplacer",
+    "scores": {
+      "midi": 9,
+      "setup": 4
+    }
+  },
+  {
     "id": "com.gabrielacevedo.pluginfinder.luna",
     "name": "PluginFinder",
     "scores": {}
@@ -520,13 +545,15 @@
     "id": "com.juanbru.gainstaging",
     "name": "Gain Staging",
     "scores": {
-      "mixing": 7
+      "mixing": 7,
+      "setup": 5
     }
   },
   {
     "id": "com.juanbru.phasealign",
     "name": "Phase Align",
     "scores": {
+      "editing": 6,
       "mixing": 5
     }
   },
@@ -923,6 +950,13 @@
     }
   },
   {
+    "id": "io.faderbridge.console1_fader_mk3",
+    "name": "Fader Bridge",
+    "scores": {
+      "mixing": 9
+    }
+  },
+  {
     "id": "io.github.iamadan.luna_ni_kontrol_mk3",
     "name": "LUNA → NI Kontrol Mk3",
     "scores": {}
@@ -941,6 +975,15 @@
     "id": "io.github.shawngrona.newb",
     "name": "Newb",
     "scores": {}
+  },
+  {
+    "id": "local.lunatools.batchrenameclips",
+    "name": "Batch Rename Clips",
+    "scores": {
+      "comping": 4,
+      "editing": 7,
+      "setup": 8
+    }
   },
   {
     "id": "local.workflow.sample-browser",
