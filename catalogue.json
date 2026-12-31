@@ -167,6 +167,13 @@
     }
   },
   {
+    "id": "com.donovick.jazz_chord_lab",
+    "name": "Jazz Chord Lab",
+    "scores": {
+      "midi": 9
+    }
+  },
+  {
     "id": "com.dynamicsoundworks.colorplus",
     "name": "COLOR+",
     "scores": {
@@ -204,6 +211,11 @@
     "scores": {
       "recording": 5
     }
+  },
+  {
+    "id": "com.eventfieldaudio.modalflight.luna",
+    "name": "Modal Flight",
+    "scores": {}
   },
   {
     "id": "com.eventfieldaudio.notespad.luna",
@@ -479,6 +491,11 @@
   {
     "id": "com.gabrielacevedo.pluginfinder.luna",
     "name": "PluginFinder",
+    "scores": {}
+  },
+  {
+    "id": "com.gabrielacevedo.protoolsimporter.luna",
+    "name": "Pro Tools Importer",
     "scores": {}
   },
   {
