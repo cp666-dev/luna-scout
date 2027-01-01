@@ -300,13 +300,6 @@
     }
   },
   {
-    "id": "com.fedetrillo.align",
-    "name": "V-Align",
-    "scores": {
-      "editing": 8
-    }
-  },
-  {
     "id": "com.fedetrillo.arranger",
     "name": "Arranger",
     "scores": {
@@ -381,13 +374,6 @@
     "name": "MIDI Gear",
     "scores": {
       "midi": 7
-    }
-  },
-  {
-    "id": "com.fedetrillo.modulators",
-    "name": "Modulators",
-    "scores": {
-      "mixing": 5
     }
   },
   {
